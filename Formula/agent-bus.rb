@@ -3,8 +3,8 @@
 class AgentBus < Formula
   desc "File-backed handoff bus for coding agents sharing repos and worktrees"
   homepage "https://github.com/scottbaggett/agent-bus"
-  url "https://github.com/scottbaggett/agent-bus/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "4f398046f8bbcc5c7eca08c6bff85db8ade8b8cf474068fcca241bfb28e31d69"
+  url "https://github.com/scottbaggett/agent-bus/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "8015f9ed9cc2b591b4bc218597bc5b9e05a4003bd45a167b8ed8efa4b70f7e10"
 
   depends_on "go" => :build
   depends_on "jq"
